@@ -1,7 +1,7 @@
 # Timothy King, GISP
 
 **Owner, LTK GIS Consulting, LLC** (founded 2016) and **Gathering Place Properties, LLC** (founded 2021) · Cloudcroft, New Mexico
-GIS professional (GISP since 2013) · Cultural resource management since 1990 · Builder with Grok
+GIS professional (GISP since 2013) · Cultural resource management since 1990 · Former Mayor of Cloudcroft · Builder with Grok
 
 ---
 
@@ -36,6 +36,8 @@ software that helps run it.
 - Cultural resource management since 1990, including BLM and USFS contract work
   in Alaska and Salt Lake City
 - GISP (GIS Professional) since 2013
+- Mayor, Village of Cloudcroft, NM (December 2024 – December 2025)
+- Village Trustee, Cloudcroft, NM (January 2024 – December 2024)
 
 ## Education
 - BA, Anthropology/Archaeology, Youngstown State University (1992)
