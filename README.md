@@ -1,7 +1,7 @@
 # Timothy King, GISP
 
 **Owner, LTK GIS Consulting, LLC** (founded 2016) and **Gathering Place Properties, LLC** (founded 2021) · Cloudcroft, New Mexico
-GIS professional (GISP since 2013) · Cultural resource management since 1991 · Builder with Grok
+GIS professional (GISP since 2013) · Cultural resource management since 1990 · Builder with Grok
 
 ---
 
@@ -33,7 +33,7 @@ software that helps run it.
 - Trimble Catalyst GNSS
 
 ## Background
-- Cultural resource management since 1991, including BLM and USFS contract work
+- Cultural resource management since 1990, including BLM and USFS contract work
   in Alaska and Salt Lake City
 - GISP (GIS Professional) since 2013
 
